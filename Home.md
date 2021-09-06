@@ -5,6 +5,7 @@
 - Ensure consistency of design (colour scheme, fonts, etc.)
 - Styling the tabs
 - Hamburger icon on the left side of the topnav
+- Implement the auto-expanding accordions
 
 ### Content
 
