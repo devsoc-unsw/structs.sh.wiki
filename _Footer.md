@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/csesoc/Structs.sh/master/client/src/assets/img/structs.png)
