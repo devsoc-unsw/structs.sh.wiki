@@ -21,5 +21,6 @@
 
 # Discussion Topics
 
+- What is the overall UI design theme we're going for?
 - How do we differentiate between difficulty of content and audience, eg. between COMP1511 and COMP2521?
 - Should we incorporate community feedback? Eg. Notangles has a feedback form which has racked up about ~30 responses, apparently
